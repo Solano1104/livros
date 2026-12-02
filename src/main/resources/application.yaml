@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: livros
+  datasource:
+    url: jdbc:mysql://localhost:3306/biblioteca
+    username: livros_app
+    password: "123"
+  jpa:
+    hibernate:
+      ddl-auto: update
